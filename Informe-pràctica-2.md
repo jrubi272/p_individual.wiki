@@ -1,0 +1,5 @@
+Per a aquesta segona pràctica individual he hagut de editar el html i css de la anterior pràctica. He canviat els colors de la pàgina per una paleta de liles i un daurat quan es clicka en un botó per a donar-li una mica de contrast.
+
+A continuació, he hagut de aplicar una grid a la pàgina per a col·locar els botons, només ha hagut de fer una class "container" per als elements de la grid i posteriorment, una class per a cada botó. Després, en el CSS, he asignat al container la "grid" i a cada class dels botons les seves respectives posicions.
+
+Per a la pàgina de les cartes he fet el mateix, un container per a les cartes i dues class per a les cartes, agrupant-les de dos en dos per a facilitar el procés. Després envers de fer una grid dividida en 1-2-1, he fet una en 3-1-3 per a centrar bé les cartes en el centre de la pantalla.
